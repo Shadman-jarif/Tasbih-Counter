@@ -1,0 +1,28 @@
+#meow{
+    display: block;
+    text-align: center;
+    font-size: 9em;
+    color: antiquewhite;
+}
+#Btncontainer{
+    display: block;
+    text-align: center;
+}
+#Back{
+    background-color: rgb(17, 18, 17);
+}
+.buttons{
+    font-size: 1.5em;
+    padding: 10 px , 20px;
+    border-radius: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: rgb(244, 47, 8);
+    cursor: pointer;
+    transition: background-color 0.23s ;
+}
+#nameo{
+    color: brown;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
